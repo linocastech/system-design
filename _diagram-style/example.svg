@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" font-family="Helvetica, Arial, sans-serif">
+<rect width="1100" height="460" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5E5E5E"/></marker></defs>
+<line x1="210" y1="195.0" x2="238" y2="195.0" stroke="#5E5E5E" stroke-width="2" marker-end="url(#a)"/>
+<text x="225.0" y="185.0" font-size="15" fill="#1e1e1e" text-anchor="middle">1</text>
+<line x1="410" y1="195.0" x2="458" y2="195.0" stroke="#5E5E5E" stroke-width="2" marker-end="url(#a)"/>
+<text x="435.0" y="185.0" font-size="15" fill="#1e1e1e" text-anchor="middle">2</text>
+<line x1="630" y1="195.0" x2="658" y2="195.0" stroke="#5E5E5E" stroke-width="2" marker-end="url(#a)"/>
+<text x="645.0" y="185.0" font-size="15" fill="#1e1e1e" text-anchor="middle">3</text>
+<line x1="830" y1="195.0" x2="878" y2="135.0" stroke="#5E5E5E" stroke-width="2" marker-end="url(#a)"/>
+<text x="855.0" y="155.0" font-size="15" fill="#1e1e1e" text-anchor="middle">4</text>
+<line x1="830" y1="195.0" x2="878" y2="275.0" stroke="#5E5E5E" stroke-width="2" marker-end="url(#a)"/>
+<text x="855.0" y="225.0" font-size="15" fill="#1e1e1e" text-anchor="middle">5</text>
+<line x1="745.0" y1="300" x2="743.0" y2="232" stroke="#5E5E5E" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="759.0" y="255.0" font-size="15" fill="#1e1e1e" text-anchor="start">deploy</text>
+<rect x="40" y="160" width="170" height="70" rx="12" fill="#EAEAEA" stroke="#5E5E5E" stroke-width="2"/>
+<text x="125.0" y="201.0" font-size="16" fill="#1e1e1e" text-anchor="middle">Users</text>
+<rect x="240" y="160" width="170" height="70" rx="12" fill="#CECBF6" stroke="#534AB7" stroke-width="2"/>
+<text x="325.0" y="201.0" font-size="16" fill="#1e1e1e" text-anchor="middle">CloudFront + WAF</text>
+<rect x="460" y="160" width="170" height="70" rx="12" fill="#B5D4F4" stroke="#185FA5" stroke-width="2"/>
+<text x="545.0" y="201.0" font-size="16" fill="#1e1e1e" text-anchor="middle">ALB</text>
+<rect x="660" y="160" width="170" height="70" rx="12" fill="#B5D4F4" stroke="#185FA5" stroke-width="2"/>
+<text x="745.0" y="201.0" font-size="16" fill="#1e1e1e" text-anchor="middle">Service on EKS</text>
+<rect x="880" y="100" width="170" height="70" rx="12" fill="#C0DD97" stroke="#3B6D11" stroke-width="2"/>
+<text x="965.0" y="141.0" font-size="16" fill="#1e1e1e" text-anchor="middle">RDS + read replica</text>
+<rect x="880" y="240" width="170" height="70" rx="12" fill="#C0DD97" stroke="#3B6D11" stroke-width="2"/>
+<text x="965.0" y="281.0" font-size="16" fill="#1e1e1e" text-anchor="middle">S3</text>
+<rect x="660" y="300" width="170" height="70" rx="12" fill="#FAC775" stroke="#854F0B" stroke-width="2"/>
+<text x="745.0" y="341.0" font-size="16" fill="#1e1e1e" text-anchor="middle">CI/CD pipeline</text>
+<rect x="40" y="410" width="18" height="18" rx="4" fill="#B5D4F4" stroke="#185FA5" stroke-width="2"/><text x="66" y="424" font-size="14" fill="#444">Compute</text>
+<rect x="180" y="410" width="18" height="18" rx="4" fill="#C0DD97" stroke="#3B6D11" stroke-width="2"/><text x="206" y="424" font-size="14" fill="#444">Data</text>
+<rect x="320" y="410" width="18" height="18" rx="4" fill="#CECBF6" stroke="#534AB7" stroke-width="2"/><text x="346" y="424" font-size="14" fill="#444">Security</text>
+<rect x="460" y="410" width="18" height="18" rx="4" fill="#FAC775" stroke="#854F0B" stroke-width="2"/><text x="486" y="424" font-size="14" fill="#444">CI/CD</text>
+<rect x="600" y="410" width="18" height="18" rx="4" fill="#EAEAEA" stroke="#5E5E5E" stroke-width="2"/><text x="626" y="424" font-size="14" fill="#444">External</text>
+<text x="740" y="424" font-size="14" fill="#444">solid = request flow (numbered) · dashed = deploy</text>
+</svg>
